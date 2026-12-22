@@ -1,4 +1,3 @@
-<img width="1280" height="678" alt="WhatsApp Image 2026-12-21 at 9 17 16 PM" src="https://github.com/user-attachments/assets/406752e9-7b53-4814-a0bf-03b0511459d1" />
 # EXP-6-CHARACTERISTICS-OF-UJT
 1. AIM
 To plot the characteristics of UJT (2N2446) and to determine the intrinsic stand-off ratio from the graph.
