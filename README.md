@@ -38,9 +38,11 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 9. OBSERVATION
 
 Simulation Results:
-
 <img width="1280" height="671" alt="WhatsApp Image 2026-12-21 at 9 17 17 PM" src="https://github.com/user-attachments/assets/73ce3b2a-5cb6-4d26-ae03-b6b4132e2f5c" />
 
+<img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/bdee4908-a15a-49b2-99da-d32eef827d28" />
+
+<img width="1600" height="839" alt="image" src="https://github.com/user-attachments/assets/51950318-bf8f-4071-be65-dc028033a529" />
 
 
 For VBB = 5 V and VBB = 8 V
